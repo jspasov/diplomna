@@ -1,0 +1,11 @@
+pair,dividend,strategy
+P1-P5,0.9696,attack
+P3-P5,0.9559,attack
+P2-P5,0.9492,attack
+P1-P3,0.9219,attack
+P2-P3,0.9032,attack
+P4-P5,0.8942,attack
+P1-P4,0.865,attack
+P2-P4,0.849,attack
+P3-P4,0.8477,attack
+P1-P2,0.5161,attack
